@@ -1,5 +1,8 @@
 # mbentley/acme.sh
 
+> [!WARNING]
+> I no longer use this repo and have archived it. The images are still available but are no longer maintained.
+
 docker image for [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh)
 based off of alpine:latest
 
